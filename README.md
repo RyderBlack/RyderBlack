@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="./images/github_banner_2027-mods.png" width="1000" alt="Ryhad Boughanmi GitHub banner" />
-</p>
+</p> -->
 
 ## 👋 About Me
 
