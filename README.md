@@ -1,82 +1,64 @@
 <p align="center">
-   <!-- <img src="./banner_github_01.png" width="600" /> -->
-    <img src="./images/github_banner_2027-mods.png" width="1000" />
+  <img src="./images/github_banner_2027-mods.png" width="1000" alt="Ryhad Boughanmi GitHub banner" />
 </p>
 
-##
+## 👋 About Me
 
-<!-- <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=800&color=fcfcfc&width=400&lines=Full+Stack+Developer+%F0%9F%92%BB;3D+Artist+and+Designer+%F0%9F%8E%A8;Always+learning+new+things+%F0%9F%8C%B1" alt="Typing SVG" />
-</p> -->
+I'm a student at **42 Marseille**, preparing a Master's-level degree (RNCP level 7) in IT architecture. I'm moving towards **defensive security**: I want to use what I learn about attacks to detect them and respond to them.
 
-## 🚀 About Me
+- 🛡️ **Focus:** SOC, detection, Linux, networks and infrastructure security
+- 🚩 **Practice:** web and shell vulnerability projects at 42, Root-Me and OverTheWire
+- 🎓 **Certification:** [Networking Basics (Cisco)](https://www.credly.com/badges/43b9681d-1f39-4110-bc0a-352016c58b31)
+- 🌍 **Languages:** French, professional English (TOEIC 880)
+- 💼 **Open to:** cybersecurity internship or apprenticeship in 2027
 
-With a strong foundation in web development and a flair for 3D art and design, I enjoy building unique and engaging experiences.
+Before cybersecurity, I worked as a front-end developer, in customer support for Toyota in Montréal, and as a freelance 3D artist.
+
+## 📌 Featured Projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**k8s-portfolio**](https://github.com/RyderBlack/k8s-portfolio) | My portfolio on a local Kubernetes cluster, deployed with GitOps: self-healing, rollback, non-root containers and NetworkPolicy | Kubernetes (K3d), Argo CD, Docker, NGINX |
+| [**X-2R**](https://github.com/RyderBlack/X-2R) | A Discord-like chat with a client-server architecture, built to learn network programming | C, TCP sockets, PostgreSQL, GTK3 |
+| [**Ekho**](https://github.com/RyderBlack/Ekho) | A voice assistant that fills in event attendance sheets | Python, speech-to-text, Google Sheets API |
+| [**norm-my-py**](https://github.com/RyderBlack/norm-my-py) | A Python code style checker inspired by 42's norminette | Python, flake8 |
+
+## 🔐 Security Training
+
+- **Darkly (42):** finding and documenting web vulnerabilities (PHP, OWASP Top 10), in a team of two
+- **Snowcrash (42):** finding shell vulnerabilities
+- **Root-Me and OverTheWire:** Linux permissions, system exploration, XSS, obfuscated JavaScript
+- **NetPractice and Inception (42):** TCP/IP, routing, Docker, NGINX and TLS
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming, Web & Cloud Development
-<p align="center"> 
- 
-   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a> 
-   <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-   <a href="https://www.c-language.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c language" width="40" height="40"/></a>
-   
- <!--   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a> 
-   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/></a> 
-   <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/></a>
--->
-   <!-- <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a> 
-   <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/></a> -->
-   <!--    <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/></a> -->
-   
-   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-   <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a> 
-   <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-   
-   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-   <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/amazonwebservices/amazonwebservices-plain.svg" alt="aws" width="40" height="40"/></a> 
-   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/></a>
-   <a href="https://www.ansible.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="ansible" width="40" height="40"/></a>
-   <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/></a>
-   <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/></a>
-   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a> 
-   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a> 
- 
- <!-- 
-   <a href="https://www.autodesk.com/fr/products/maya/" target="_blank" rel="noreferrer"> <img src="./images/maya_logo.png" alt="maya" width="40" height="40"/></a>
-   <a href="https://marvelousdesigner.com/" target="_blank" rel="noreferrer"> <img src="./images/marvelous_designer_logo.png" alt="marvelous_designer" width="40" height="40"/></a>
-   <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/></a>
-   <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="./images/UE-Icon-2023-White.svg" alt="unreal" width="40" height="40" /></a> 
-</p>
+**Systems and infrastructure**
 
+![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-### 🎨 3D Art & Design
+**Security and networks**
 
-- 🎮 **Modeling:** Maya, Blender, ZBrush
-- 🖌️ **Texturing & Shading:** Substance Painter, Photoshop
-- 🦴 **Rigging & Animation:** Maya, Blender
-- 🎥 **Rendering:** Unreal Engine
-- 👕 **Cloth Simulation:** Marvelous Designer
--->
+![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-### 🔧 Additional Skills
+**Programming and data**
 
-- 🐧 **Operating Systems:** Linux (Debian/Fedora), VM (VMware/VirtualBox), servers configuration (DHCP, SSH,...)
-- 🤖 **Artificial Intelligence:** I've created chatbots using custom LLMs and Vtube Studio to give them a 2D avatar but also using Unreal Engine 5 for 3D avatars.
-- 🛠️ **APIs & Web Scraping:** I'm able to pull data from most APIs out there and scraping methods such as using Python and BeautifulSoup4 to retrieve the data.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![C](https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📫 Connect With Me
+## 📫 Contact
 
 <p align="center">
-    <a href="mailto:ryhad.boughanmi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-    <a href="https://www.linkedin.com/in/boughanmiryhad/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-    <a href="https://ryhad.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
+  <a href="mailto:ryhad.boughanmi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/boughanmiryhad/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.ryhad.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" alt="Portfolio" /></a>
 </p>
-
-
----
-
-
-<p align="center">💡 Let's connect and build something amazing together! 🚀</p>
